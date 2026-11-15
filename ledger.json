@@ -5,19 +5,19 @@
   "url": "https://x.com/TheCageProphet"
  },
  "season_rule": "Seasons are monthly. Each season closes at the end of the month with a Season Finale receipts recap.",
- "generated_at": "2026-11-07T20:36:13-08:00",
- "generated_label": "Sat Nov 7, 2026, 8:36 PM PT",
+ "generated_at": "2026-11-14T22:06:27-08:00",
+ "generated_label": "Sat Nov 14, 2026, 10:06 PM PT",
  "records": [
   {
    "season": "November 2026 Season",
-   "calls": 4,
+   "calls": 6,
    "winners": [
-    4,
-    0
+    5,
+    1
    ],
    "method": [
     1,
-    1
+    2
    ],
    "no_action": 0,
    "pending": 0,
@@ -27,6 +27,24 @@
    "closes": "2026-11-30",
    "note": null,
    "events": [
+    {
+     "calls": 2,
+     "winners": [
+      1,
+      1
+     ],
+     "method": [
+      0,
+      1
+     ],
+     "no_action": 0,
+     "pending": 0,
+     "event": "UFC 334: Gane vs Hokit",
+     "date_iso": "2026-11-14",
+     "date": "Sat Nov 14, 2026",
+     "venue": "Madison Square Garden, New York",
+     "card_status": "complete"
+    },
     {
      "calls": 4,
      "winners": [
@@ -46,7 +64,7 @@
      "card_status": "complete"
     }
    ],
-   "subtitle": "Nov 2026 · 1 event · open through Nov 30"
+   "subtitle": "Nov 2026 · 2 events · open through Nov 30"
   },
   {
    "season": "October 2026 Season",
@@ -183,6 +201,54 @@
   }
  ],
  "calls": [
+  {
+   "season": "November 2026 Season",
+   "n": null,
+   "date_iso": "2026-11-14",
+   "date": "Sat Nov 14, 2026",
+   "called": null,
+   "event": "UFC 334: Gane vs Hokit",
+   "fight": "Ciryl Gane (c) vs Josh Hokit",
+   "fight_detail": "heavyweight title, 5 rds",
+   "call": "Josh Hokit by Submission",
+   "call_quoted": false,
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Owner call (Researchy R-002 opposed)",
+   "result": "—",
+   "status": "miss",
+   "method_status": "miss",
+   "posts": [
+    {
+     "id": "2121348836312637810",
+     "url": "https://x.com/TheCageProphet/status/2121348836312637810"
+    }
+   ]
+  },
+  {
+   "season": "November 2026 Season",
+   "n": null,
+   "date_iso": "2026-11-14",
+   "date": "Sat Nov 14, 2026",
+   "called": null,
+   "event": "UFC 334: Gane vs Hokit",
+   "fight": "Kayla Harrison (c) vs Amanda Nunes",
+   "fight_detail": "women's bantamweight title, 5 rds",
+   "call": "Kayla Harrison",
+   "call_quoted": false,
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Moderate",
+   "result": "—",
+   "status": "hit",
+   "method_status": "none",
+   "posts": [
+    {
+     "id": "2121348836312637810",
+     "url": "https://x.com/TheCageProphet/status/2121348836312637810"
+    }
+   ]
+  },
   {
    "season": "November 2026 Season",
    "n": null,
