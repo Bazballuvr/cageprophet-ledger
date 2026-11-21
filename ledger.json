@@ -5,18 +5,18 @@
   "url": "https://x.com/TheCageProphet"
  },
  "season_rule": "Seasons are monthly. Each season closes at the end of the month with a Season Finale receipts recap.",
- "generated_at": "2026-11-14T22:06:27-08:00",
- "generated_label": "Sat Nov 14, 2026, 10:06 PM PT",
+ "generated_at": "2026-11-21T14:24:55-08:00",
+ "generated_label": "Sat Nov 21, 2026, 2:24 PM PT",
  "records": [
   {
    "season": "November 2026 Season",
-   "calls": 6,
+   "calls": 8,
    "winners": [
-    5,
+    7,
     1
    ],
    "method": [
-    1,
+    2,
     2
    ],
    "no_action": 0,
@@ -27,6 +27,24 @@
    "closes": "2026-11-30",
    "note": null,
    "events": [
+    {
+     "calls": 2,
+     "winners": [
+      2,
+      0
+     ],
+     "method": [
+      1,
+      0
+     ],
+     "no_action": 0,
+     "pending": 0,
+     "event": "UFC Fight Night: Prochazka vs Stirling",
+     "date_iso": "2026-11-21",
+     "date": "Sat Nov 21, 2026",
+     "venue": "ABHA Arena, Doha",
+     "card_status": "complete"
+    },
     {
      "calls": 2,
      "winners": [
@@ -64,7 +82,7 @@
      "card_status": "complete"
     }
    ],
-   "subtitle": "Nov 2026 · 2 events · open through Nov 30"
+   "subtitle": "Nov 2026 · 3 events · open through Nov 30"
   },
   {
    "season": "October 2026 Season",
@@ -201,6 +219,54 @@
   }
  ],
  "calls": [
+  {
+   "season": "November 2026 Season",
+   "n": null,
+   "date_iso": "2026-11-21",
+   "date": "Sat Nov 21, 2026",
+   "called": null,
+   "event": "UFC Fight Night: Prochazka vs Stirling",
+   "fight": "Jiri Prochazka vs Navajo Stirling",
+   "fight_detail": "light heavyweight main event, 5 rds",
+   "call": "Navajo Stirling by Finish",
+   "call_quoted": false,
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Sealed pre-event",
+   "result": "—",
+   "status": "hit",
+   "method_status": "hit",
+   "posts": [
+    {
+     "id": "2123841692025688557",
+     "url": "https://x.com/TheCageProphet/status/2123841692025688557"
+    }
+   ]
+  },
+  {
+   "season": "November 2026 Season",
+   "n": null,
+   "date_iso": "2026-11-21",
+   "date": "Sat Nov 21, 2026",
+   "called": null,
+   "event": "UFC Fight Night: Prochazka vs Stirling",
+   "fight": "Jared Cannonier vs Ikram Aliskerov",
+   "fight_detail": "middleweight",
+   "call": "Ikram Aliskerov",
+   "call_quoted": false,
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Sealed pre-event",
+   "result": "—",
+   "status": "hit",
+   "method_status": "none",
+   "posts": [
+    {
+     "id": "2123841692025688557",
+     "url": "https://x.com/TheCageProphet/status/2123841692025688557"
+    }
+   ]
+  },
   {
    "season": "November 2026 Season",
    "n": null,
