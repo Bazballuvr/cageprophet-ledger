@@ -5,8 +5,8 @@
   "url": "https://x.com/TheCageProphet"
  },
  "season_rule": "Seasons are monthly. Each season closes at the end of the month with a Season Finale receipts recap.",
- "generated_at": "2026-12-01T10:24:17-08:00",
- "generated_label": "Tue Dec 1, 2026, 10:24 AM PT",
+ "generated_at": "2026-12-04T09:43:38-08:00",
+ "generated_label": "Fri Dec 4, 2026, 9:43 AM PT",
  "records": [
   {
    "season": "December 2026 Season",
@@ -19,8 +19,8 @@
     0,
     0
    ],
-   "no_action": 1,
-   "pending": 2,
+   "no_action": 2,
+   "pending": 1,
    "label": "December Season",
    "status": "open",
    "month": "2026-12",
@@ -37,8 +37,8 @@
       0,
       0
      ],
-     "no_action": 1,
-     "pending": 2,
+     "no_action": 2,
+     "pending": 1,
      "event": "UFC Fight Night: Adesanya vs Magomedov",
      "date_iso": "2026-12-05",
      "date": "Sat Dec 5, 2026",
@@ -268,14 +268,14 @@
    "event": "UFC Fight Night: Adesanya vs Magomedov",
    "fight": "Israel Adesanya vs Shara Magomedov",
    "fight_detail": "middleweight main event, 5 rds",
-   "call": null,
+   "call": "Sealed call voided (not shown)",
    "call_quoted": false,
-   "call_source": null,
-   "sealed": true,
-   "confidence": null,
-   "result": "Pending",
-   "status": "pending",
-   "method_status": "pending",
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Mid",
+   "result": "No action",
+   "status": "no_action",
+   "method_status": "none",
    "posts": []
   },
   {
@@ -287,15 +287,20 @@
    "event": "UFC Fight Night: Adesanya vs Magomedov",
    "fight": "Ian Machado Garry vs Yaroslav Amosov",
    "fight_detail": "welterweight co-main, 5 rds",
-   "call": null,
+   "call": "Ian Machado Garry",
    "call_quoted": false,
-   "call_source": null,
-   "sealed": true,
-   "confidence": null,
+   "call_source": "ledger",
+   "sealed": false,
+   "confidence": "Mid",
    "result": "Pending",
    "status": "pending",
-   "method_status": "pending",
-   "posts": []
+   "method_status": "none",
+   "posts": [
+    {
+     "id": "2128907619775750254",
+     "url": "https://x.com/TheCageProphet/status/2128907619775750254"
+    }
+   ]
   },
   {
    "season": "December 2026 Season",
