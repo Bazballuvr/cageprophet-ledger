@@ -5,14 +5,14 @@
   "url": "https://x.com/TheCageProphet"
  },
  "season_rule": "Seasons are monthly. Each season closes at the end of the month with a Season Finale receipts recap.",
- "generated_at": "2026-12-04T09:43:38-08:00",
- "generated_label": "Fri Dec 4, 2026, 9:43 AM PT",
+ "generated_at": "2026-12-05T13:47:12-08:00",
+ "generated_label": "Sat Dec 5, 2026, 1:47 PM PT",
  "records": [
   {
    "season": "December 2026 Season",
    "calls": 3,
    "winners": [
-    0,
+    1,
     0
    ],
    "method": [
@@ -20,7 +20,7 @@
     0
    ],
    "no_action": 2,
-   "pending": 1,
+   "pending": 0,
    "label": "December Season",
    "status": "open",
    "month": "2026-12",
@@ -30,7 +30,7 @@
     {
      "calls": 3,
      "winners": [
-      0,
+      1,
       0
      ],
      "method": [
@@ -38,12 +38,12 @@
       0
      ],
      "no_action": 2,
-     "pending": 1,
+     "pending": 0,
      "event": "UFC Fight Night: Adesanya vs Magomedov",
      "date_iso": "2026-12-05",
      "date": "Sat Dec 5, 2026",
      "venue": "The Venue, Riyadh",
-     "card_status": "pending"
+     "card_status": null
     }
    ],
    "subtitle": "Dec 2026 · 1 event · open through Dec 31"
@@ -292,8 +292,8 @@
    "call_source": "ledger",
    "sealed": false,
    "confidence": "Mid",
-   "result": "Pending",
-   "status": "pending",
+   "result": "—",
+   "status": "hit",
    "method_status": "none",
    "posts": [
     {
